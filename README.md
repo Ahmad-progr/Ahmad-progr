@@ -1,8 +1,8 @@
-<p align="center"><a href="https://ahmad-mukhtiar.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Ahmad Mukhtiar, full-stack developer and data science student in Islamabad"></picture></a></p>
+<p align="center"><a href="https://ahmad-mukhtiar.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Ahmad Mukhtiar, data science student in Islamabad, building websites and small tools"></picture></a></p>
 
 I'm in my first year of data science at COMSATS. I learned Python through Harvard's CS50P, I'm learning Java in class, and I build websites with Next.js, React and Tailwind CSS.
 
-My main project is [Smart-Threadup](https://www.smart-threadup.com), a review site for things that last. I designed it, built it and run it. The rest of my projects are on [my portfolio](https://ahmad-mukhtiar.vercel.app), where you can try them in your browser.
+My main project is [Smart-Threadup](https://www.smart-threadup.com), a review site for things that last. I built it and I run it. The rest of my projects are on [my portfolio](https://ahmad-mukhtiar.vercel.app), where you can try them in your browser.
 
 <p align="center">
   <a href="https://www.smart-threadup.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/smart-threadup-dark.svg"><img src="assets/smart-threadup-light.svg" width="412" alt="Smart-Threadup, my review site for things that last"></picture></a>
